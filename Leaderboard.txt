@@ -1,0 +1,5 @@
+Adam,100
+Hammas,80
+Yunus,50
+Peter,40
+James,20
