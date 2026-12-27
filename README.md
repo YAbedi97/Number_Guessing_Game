@@ -33,12 +33,14 @@ Open the project in your preferred Java IDE.
 Navigate to the src folder.
 Run the main Java class.
 Start playing!
+
 🎯 How to Play
 Start the game.
 Enter your guess when prompted.
 The game tells you whether your guess is too high or too low.
 Keep guessing until you find the correct number or run out of attempts.
 Your score is saved to the leaderboard.
+
 📂 Project Structure
 text
 Number_Guessing_Game/
@@ -58,8 +60,8 @@ Handling user input.
 Conditional statements and loops.
 Reading and writing files.
 Building interactive console applications.
-👨‍💻 Author
 
+👨‍💻 Author
 YAbedi97
 
 GitHub: @YAbedi97
